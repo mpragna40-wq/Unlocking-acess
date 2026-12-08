@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unlocking Access - Welfare Scheme Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Unlocking Access</h1>
+      <p>Find government welfare schemes by talking or typing.</p>
+      <label>Language
+        <select id="lang">
+          <option value="en">English</option>
+          <option value="hi">हिंदी</option>
+          <option value="kn">ಕನ್ನಡ</option>
+          <option value="te">తెలుగు</option>
+        </select>
+      </label>
+    </header>
+    <section id="chat" aria-live="polite"></section>
+    <section id="schemes"></section>
+    <form id="composer">
+      <input id="message" autocomplete="off" placeholder="e.g. I am a farmer from Mandya, 45 years old">
+      <button type="button" id="mic" title="Hold to talk">🎤</button>
+      <button type="submit">Send</button>
+    </form>
+    <label class="speak"><input type="checkbox" id="speak"> Read replies aloud</label>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

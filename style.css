@@ -1,0 +1,19 @@
+:root { --bg: #f6f7fb; --card: #fff; --ink: #1d2433; --muted: #5b6475; --accent: #0b7a5c; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Noto Sans", sans-serif; background: var(--bg); color: var(--ink); }
+.app { max-width: 720px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; min-height: 100vh; gap: 12px; }
+header h1 { margin: 0; color: var(--accent); }
+header p { margin: 4px 0 8px; color: var(--muted); }
+#chat { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.msg { padding: 10px 14px; border-radius: 14px; max-width: 85%; white-space: pre-wrap; line-height: 1.4; }
+.bot { background: var(--card); align-self: flex-start; box-shadow: 0 1px 2px #0001; }
+.user { background: var(--accent); color: #fff; align-self: flex-end; }
+#schemes { display: grid; gap: 8px; }
+.card { background: var(--card); border-left: 4px solid var(--accent); padding: 10px 12px; border-radius: 8px; }
+.card.unknown { border-left-color: #c98a00; }
+.card a { color: var(--accent); }
+#composer { display: flex; gap: 8px; position: sticky; bottom: 0; background: var(--bg); padding: 8px 0; }
+#composer input { flex: 1; padding: 12px; border-radius: 10px; border: 1px solid #ccd; font-size: 16px; }
+button { padding: 0 14px; border-radius: 10px; border: 0; background: var(--accent); color: #fff; font-size: 16px; cursor: pointer; }
+#mic.recording { background: #c0392b; }
+.speak { color: var(--muted); font-size: 14px; }

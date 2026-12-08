@@ -1,0 +1,14 @@
+# Core (enough to run the text chat, IVR webhooks and tests)
+flask>=3.0
+python-dotenv>=1.0
+pytest>=8.0
+
+# Speech
+openai-whisper>=20231117   # also needs ffmpeg installed on the system
+gTTS>=2.5
+# TTS>=0.22                # Coqui TTS (optional, heavy): set TTS_ENGINE=coqui
+
+# LLM (LLaMA 3 through LangChain) - install the one you use
+langchain-core>=0.3
+langchain-ollama>=0.2      # LLM_PROVIDER=ollama  (local, free)
+langchain-groq>=0.2        # LLM_PROVIDER=groq    (cloud, free tier)
